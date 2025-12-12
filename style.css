@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background: #730202;
+    color: white;
+    padding: 60px 20px;
+}
+
+/* Project card styling */
+.project-card {
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Photo layout: 2 side-by-side */
+.project-media {
+    display: flex;
+    gap: 15px; /* spacing between photo 1 and 2 */
+    justify-content: center; /* optional: center the images */
+    margin: 15px 0; /* only top & bottom margin for container */
+}
+
+.project-media img {
+    width: 100%;
+    max-width: 50%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Remove all individual img margins */
+.project-media img:nth-child(1),
+.project-media img:nth-child(2) {
+    margin: 0;
+}
+
+section {
+    padding: 25px 20px 0px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+h2 {
+    color: #730202;
+    margin-bottom: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Video styling */
+.project-video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    margin-top: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+    .project-media {
+        flex-direction: column;
+    }
+
+    .project-media img {
+        max-width: 100%;
+    }
+}
+
+a {
+    display: inline-block;      /* Makes it behave like a button */
+    color: #ec0e0e;           /* Text color */  
+    margin-top: 20px;
+    padding: 6px 18px;         /* Space inside the button */
+    border-radius: 4px;         /* Rounded corners */
+    font-weight: 500;           /* Bold text */
+    transition: 0.3s ease;      /* Smooth hover effect */
+}
+
+a:hover {
+    background-color: #730202; /* Darker shade on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+a:active {
+    transform: translateY(0);      /* Button pressed effect */
+    background-color: #330000;     /* Even darker shade */
+}
+
+a:focus {
+    outline: 2px solid #f0a500;  /* Highlight for keyboard users */
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    margin-top: 40px;
+}
